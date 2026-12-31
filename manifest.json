@@ -1,0 +1,10 @@
+{
+  "id": "daily-hub",
+  "name": "Daily Hub",
+  "version": "2.0.0",
+  "minAppVersion": "1.11.4",
+  "description": "Plan your day with Google Calendar, Google Tasks, Markdown tasks, habits, and daily reflections.",
+  "author": "marchernie",
+  "authorUrl": "https://github.com/marchernie",
+  "isDesktopOnly": false
+}

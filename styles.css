@@ -1,0 +1,1632 @@
+.dnw-inline-root {
+	background-color: transparent;
+	color: #2c2b29;
+	font-family: var(--font-interface);
+	padding: 8px 0 48px 0;
+	max-width: 980px;
+	margin: 0 auto;
+	box-sizing: border-box;
+	height: auto !important;
+	min-height: 0 !important;
+	overflow: visible !important;
+}
+
+.theme-dark .dnw-inline-root {
+	color: #e5e2dc;
+}
+
+/* Полное скрытие исходных секций заметки и виртуального заполнителя, когда активен виджет */
+.dnw-hidden-section {
+	display: none !important;
+}
+
+.markdown-preview-sizer:has(.dnw-inline-host) > div:not(.mod-header):not(.dnw-inline-host):not(:has(.dnw-inline-host)),
+.markdown-preview-sizer:has(.dnw-inline-host) > .markdown-preview-pusher {
+	display: none !important;
+}
+
+/* Разблокировка естественной прокрутки страницы в режиме чтения Obsidian */
+.markdown-preview-view:has(.dnw-inline-root) {
+	overflow-y: auto !important;
+	-webkit-overflow-scrolling: touch !important;
+}
+
+.markdown-preview-sizer:has(.dnw-inline-root) {
+	height: auto !important;
+	min-height: 0 !important;
+	padding-bottom: 48px !important;
+	overflow: visible !important;
+}
+
+/* Шапка */
+.dnw-header {
+	margin-bottom: 18px;
+}
+
+.dnw-top-bar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.dnw-brand {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	background: transparent;
+}
+
+.dnw-season-icon {
+	background: transparent;
+	font-size: 20px;
+	line-height: 1;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.dnw-brand-title {
+	font-weight: 700;
+	font-size: 22px;
+	letter-spacing: -0.01em;
+}
+
+.dnw-top-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.dnw-header-overdue-pill {
+	font-size: 12px;
+	font-weight: 600;
+	color: #963c35;
+	background-color: #f9ebe9;
+	border: 1px solid #e7c5c0;
+	padding: 5px 12px;
+	border-radius: 999px;
+}
+
+/* Универсальная белая кнопка с тонкой рамкой в стиле домашней страницы */
+.dnw-sage-outline-btn {
+	background-color: #ffffff !important;
+	border: 1px solid #e2dfd8 !important;
+	color: #4f5d52 !important;
+	border-radius: 999px !important;
+	padding: 6px 14px !important;
+	font-size: 12.5px !important;
+	font-weight: 500 !important;
+	cursor: pointer !important;
+	transition: all 0.16s ease !important;
+	box-shadow: none !important;
+	height: auto !important;
+	min-height: 0 !important;
+	line-height: 1.25 !important;
+}
+
+.dnw-sage-outline-btn:hover {
+	background-color: #f7f8f6 !important;
+	border-color: var(--dnw-accent, #9caf88) !important;
+	color: #2f3e32 !important;
+}
+
+.theme-dark .dnw-sage-outline-btn {
+	background-color: rgba(255, 255, 255, 0.05) !important;
+	border-color: rgba(156, 175, 136, 0.45) !important;
+	color: #d6dfd7 !important;
+}
+
+/* Трекер привычек (4 кнопки) */
+.dnw-habits-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.dnw-habit-btn {
+	background-color: #ffffff !important;
+	border: 1px solid #e2dfd8 !important;
+	color: #4a4843 !important;
+	border-radius: 999px !important;
+	padding: 6px 15px !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	cursor: pointer !important;
+	transition: all 0.16s ease !important;
+	box-shadow: none !important;
+	height: auto !important;
+	min-height: 0 !important;
+	line-height: 1.25 !important;
+}
+
+.dnw-habit-btn:hover {
+	border-color: var(--dnw-accent, #9caf88) !important;
+	background-color: #f9faf8 !important;
+}
+
+.dnw-habit-btn.is-active {
+	background-color: var(--dnw-accent, #9caf88) !important;
+	border-color: var(--dnw-accent, #9caf88) !important;
+	color: #ffffff !important;
+	font-weight: 600 !important;
+}
+
+.theme-dark .dnw-habit-btn {
+	background-color: rgba(255, 255, 255, 0.05) !important;
+	border-color: rgba(255, 255, 255, 0.14) !important;
+	color: #d8d5ce !important;
+}
+
+.theme-dark .dnw-habit-btn.is-active {
+	background-color: #7c9368 !important;
+	border-color: #7c9368 !important;
+	color: #ffffff !important;
+}
+
+/* Переключатель Календарь | Задачи | Итоги дня */
+.dnw-nav-row {
+	display: flex;
+	align-items: center;
+}
+
+.dnw-pill-switcher {
+	display: inline-flex;
+	align-items: center;
+	background-color: #ffffff;
+	border: 1px solid #e2dfd8;
+	border-radius: 999px;
+	padding: 3px;
+	gap: 3px;
+	height: 36px;
+	min-height: 36px;
+	max-height: 36px;
+	box-sizing: border-box;
+	overflow: hidden;
+}
+
+.theme-dark .dnw-pill-switcher {
+	background-color: rgba(255, 255, 255, 0.05);
+	border-color: rgba(255, 255, 255, 0.14);
+}
+
+.dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn,
+body.is-mobile .dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn,
+body.is-phone .dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn {
+	-webkit-appearance: none !important;
+	appearance: none !important;
+	background: transparent !important;
+	border: none !important;
+	border-radius: 999px !important;
+	padding: 0 16px !important;
+	margin: 0 !important;
+	height: 28px !important;
+	min-height: 28px !important;
+	max-height: 28px !important;
+	width: auto !important;
+	min-width: 0 !important;
+	line-height: 28px !important;
+	font-size: 13px !important;
+	font-weight: 500 !important;
+	color: #6b6862 !important;
+	cursor: pointer !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	white-space: nowrap !important;
+	box-sizing: border-box !important;
+	transition: background-color 0.16s ease, color 0.16s ease !important;
+	box-shadow: none !important;
+}
+
+.dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn:hover {
+	color: #2c2b29 !important;
+}
+
+.dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn.is-active,
+body.is-mobile .dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn.is-active,
+body.is-phone .dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn.is-active {
+	background-color: var(--dnw-accent, #9caf88) !important;
+	color: #ffffff !important;
+	font-weight: 600 !important;
+	border-radius: 999px !important;
+}
+
+/* Канбан-доска: белые карточки с тонкими рамками */
+.dnw-kanban-board {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+	gap: 14px;
+	align-items: start;
+	height: auto !important;
+	overflow: visible !important;
+}
+
+.dnw-kanban-col {
+	background-color: #ffffff;
+	border: 1px solid #e2dfd8;
+	border-radius: 18px;
+	padding: 14px;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+	height: auto !important;
+	overflow: visible !important;
+}
+
+.theme-dark .dnw-kanban-col {
+	background-color: #242424;
+	border-color: rgba(255, 255, 255, 0.12);
+}
+
+.dnw-kanban-col.dnw-drop-target {
+	border-color: var(--dnw-accent, #9caf88);
+	box-shadow: 0 0 0 2px rgba(156, 175, 136, 0.25);
+}
+
+.dnw-kanban-col-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 12px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #f0ede6;
+}
+
+.theme-dark .dnw-kanban-col-header {
+	border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.dnw-kanban-col-title {
+	font-size: 11.5px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	color: #6d6962;
+}
+
+.dnw-q-badge {
+	background-color: #f6f4ef;
+	border: 1px solid #e6e2d8;
+	color: #5c5852;
+	font-size: 11.5px;
+	font-weight: 600;
+	padding: 1px 8px;
+	border-radius: 999px;
+}
+
+.theme-dark .dnw-q-badge {
+	background-color: rgba(255, 255, 255, 0.08);
+	border-color: rgba(255, 255, 255, 0.12);
+	color: #d6d3cc;
+}
+
+.dnw-empty-text {
+	text-align: center;
+	color: #9b968e;
+	font-size: 12.5px;
+	padding: 16px 0;
+}
+
+/* Карточка задачи */
+.dnw-task-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	padding: 10px 11px;
+	border-radius: 14px;
+	margin-bottom: 8px;
+	cursor: pointer;
+	border: 1px solid #eae7e0;
+	background-color: #ffffff;
+	transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.dnw-task-item.no-deadline {
+	background-color: #ffffff;
+}
+
+.dnw-task-item.has-deadline {
+	background-color: #f2f6f2;
+	border-color: #d3e0d4;
+}
+
+.dnw-task-item.is-overdue {
+	background-color: #fbf1ef;
+	border-color: #ebd0cc;
+}
+
+.theme-dark .dnw-task-item.no-deadline {
+	background-color: #2b2b2b;
+	border-color: rgba(255, 255, 255, 0.1);
+}
+
+.theme-dark .dnw-task-item.has-deadline {
+	background-color: #273129;
+	border-color: #3f5243;
+}
+
+.theme-dark .dnw-task-item.is-overdue {
+	background-color: #362624;
+	border-color: #5c3c38;
+}
+
+.dnw-task-item:hover {
+	transform: translateY(-1px);
+	border-color: var(--dnw-accent, #9caf88);
+}
+
+.dnw-task-item.is-dragging {
+	opacity: 0.45;
+}
+
+.dnw-task-item.is-done .dnw-task-title {
+	text-decoration: line-through;
+	opacity: 0.55;
+}
+
+.dnw-drag-handle {
+	color: #c2bdb4;
+	font-size: 13px;
+	line-height: 1.4;
+	cursor: grab;
+	user-select: none;
+	padding-top: 1px;
+}
+
+.dnw-task-checkbox {
+	margin-top: 3px;
+	cursor: pointer;
+	accent-color: var(--dnw-accent, #9caf88);
+}
+
+.dnw-task-content {
+	flex: 1;
+	min-width: 0;
+}
+
+/* Заголовок задачи и миниатюрная стрелка сворачивания */
+.dnw-task-title-row {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 6px;
+}
+
+.dnw-task-title {
+	font-size: 13.5px;
+	font-weight: 500;
+	line-height: 1.38;
+	word-break: break-word;
+	flex: 1;
+}
+
+.dnw-desc-chevron {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	border-radius: 6px;
+	color: #8c877f;
+	font-size: 14px;
+	line-height: 1;
+	cursor: pointer;
+	flex-shrink: 0;
+	user-select: none;
+	transition: transform 0.16s ease, background-color 0.15s ease, color 0.15s ease;
+	transform: rotate(-90deg);
+}
+
+.dnw-desc-chevron:hover {
+	background-color: #f4f2ec;
+	color: #3f4f42;
+}
+
+.dnw-desc-chevron.is-expanded {
+	transform: rotate(0deg);
+	color: #5c725e;
+}
+
+/* Сворачиваемое описание */
+.dnw-task-desc {
+	font-size: 12px;
+	color: #6e6a63;
+	margin-top: 5px;
+	line-height: 1.42;
+	white-space: pre-line;
+	word-break: break-word;
+	padding-left: 8px;
+	border-left: 2px solid #e6e2d8;
+	cursor: pointer;
+}
+
+.dnw-task-desc.is-collapsed {
+	display: none;
+}
+
+.dnw-task-desc.is-expanded {
+	display: block;
+}
+
+.theme-dark .dnw-task-desc {
+	color: #aba69e;
+	border-left-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Ссылки внутри задач и заметок */
+.dnw-wiki-link,
+.dnw-ext-link {
+	color: #537056 !important;
+	text-decoration: underline !important;
+	text-underline-offset: 2px;
+	cursor: pointer;
+	font-weight: 500;
+}
+
+.dnw-wiki-link:hover,
+.dnw-ext-link:hover {
+	color: #364e39 !important;
+}
+
+.theme-dark .dnw-wiki-link,
+.theme-dark .dnw-ext-link {
+	color: #a6c4a8 !important;
+}
+
+/* Мета-бейджи задачи */
+.dnw-task-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 5px;
+	margin-top: 7px;
+}
+
+.dnw-deadline-badge {
+	font-size: 11px;
+	font-weight: 500;
+	color: #48634b;
+	background-color: #e6efe6;
+	padding: 2px 8px;
+	border-radius: 999px;
+}
+
+.dnw-overdue-badge {
+	font-size: 11px;
+	font-weight: 600;
+	color: #963c35;
+	background-color: #f7dfdc;
+	padding: 2px 8px;
+	border-radius: 999px;
+}
+
+/* Нежные пастельные теги приоритетов */
+.dnw-prio-badge {
+	font-size: 11px;
+	font-weight: 500;
+	padding: 2px 9px;
+	border-radius: 999px;
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.dnw-prio-q1 {
+	background-color: #fceeed;
+	color: #8f4743;
+	border: 1px solid #f2d7d5;
+}
+
+.dnw-prio-q2 {
+	background-color: #eef5ef;
+	color: #46634a;
+	border: 1px solid #d7e6d9;
+}
+
+.dnw-prio-q3 {
+	background-color: #fbf5e8;
+	color: #856735;
+	border: 1px solid #efe2c8;
+}
+
+.dnw-prio-q4 {
+	background-color: #f3f4f7;
+	color: #5b606e;
+	border: 1px solid #e1e3ea;
+}
+
+.theme-dark .dnw-prio-q1 {
+	background-color: rgba(212, 122, 115, 0.18);
+	color: #f0b3ae;
+	border-color: rgba(212, 122, 115, 0.3);
+}
+
+.theme-dark .dnw-prio-q2 {
+	background-color: rgba(156, 175, 136, 0.18);
+	color: #c2d6c4;
+	border-color: rgba(156, 175, 136, 0.3);
+}
+
+.theme-dark .dnw-prio-q3 {
+	background-color: rgba(214, 178, 110, 0.18);
+	color: #ead3a4;
+	border-color: rgba(214, 178, 110, 0.3);
+}
+
+.theme-dark .dnw-prio-q4 {
+	background-color: rgba(160, 168, 184, 0.16);
+	color: #c9cedb;
+	border-color: rgba(160, 168, 184, 0.26);
+}
+
+.dnw-add-task-btn {
+	width: 100%;
+	justify-content: center;
+	margin-top: 6px;
+}
+
+/* Раздел «Итоги дня» */
+.dnw-notes-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+	gap: 14px;
+	align-items: start;
+}
+
+.dnw-note-card {
+	background-color: #ffffff;
+	border: 1px solid #e2dfd8;
+	border-radius: 18px;
+	padding: 16px;
+}
+
+.theme-dark .dnw-note-card {
+	background-color: #242424;
+	border-color: rgba(255, 255, 255, 0.12);
+}
+
+.dnw-note-card-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 10px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #f0ede6;
+}
+
+.theme-dark .dnw-note-card-header {
+	border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.dnw-note-card-title {
+	font-weight: 600;
+	font-size: 14.5px;
+}
+
+.dnw-note-edit-btn {
+	background-color: #ffffff !important;
+	border: 1px solid #e2dfd8 !important;
+	color: #5c685e !important;
+	border-radius: 999px !important;
+	padding: 3px 11px !important;
+	font-size: 11.5px !important;
+	font-weight: 500 !important;
+	cursor: pointer !important;
+	box-shadow: none !important;
+	height: auto !important;
+	min-height: 0 !important;
+}
+
+.dnw-note-edit-btn:hover {
+	border-color: var(--dnw-accent, #9caf88) !important;
+	color: #2f3e32 !important;
+}
+
+.dnw-note-preview {
+	font-size: 13.5px;
+	line-height: 1.52;
+	color: #3a3835;
+	cursor: text;
+	min-height: 36px;
+}
+
+.theme-dark .dnw-note-preview {
+	color: #dcd9d0;
+}
+
+.dnw-note-placeholder {
+	color: #a09b92;
+	font-style: italic;
+	font-size: 13px;
+}
+
+.dnw-note-bullet-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 7px;
+	margin-bottom: 4px;
+}
+
+.dnw-note-bullet-dot {
+	color: #8fa389;
+	font-weight: 700;
+}
+
+.dnw-note-bullet-text {
+	flex: 1;
+	word-break: break-word;
+}
+
+.dnw-note-line {
+	margin-bottom: 4px;
+	word-break: break-word;
+}
+
+.dnw-note-spacer {
+	height: 8px;
+}
+
+.dnw-note-textarea {
+	width: 100%;
+	border: 1px solid var(--dnw-accent, #9caf88);
+	border-radius: 12px;
+	padding: 10px 12px;
+	font-family: inherit;
+	font-size: 13.5px;
+	line-height: 1.5;
+	background-color: #fcfcfa;
+	color: inherit;
+	resize: none;
+	overflow: hidden;
+	box-sizing: border-box;
+}
+
+.theme-dark .dnw-note-textarea {
+	background-color: #1f1f1f;
+	border-color: #7c9368;
+}
+
+/* Модальное окно задачи и события */
+.dnw-modal h2 {
+	margin-top: 0;
+	margin-bottom: 16px;
+	font-size: 18px;
+}
+
+.dnw-form-group {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 14px;
+}
+
+.dnw-form-group label {
+	font-size: 12px;
+	font-weight: 600;
+	color: #6b6760;
+}
+
+.dnw-form-group input[type="text"],
+.dnw-form-group input[type="date"],
+.dnw-form-group input[type="time"],
+.dnw-form-group textarea,
+.dnw-form-group select {
+	width: 100%;
+	padding: 8px 11px;
+	border-radius: 10px;
+	border: 1px solid #dcd9d0;
+	background: var(--background-primary);
+	box-sizing: border-box;
+	font-size: 13.5px;
+}
+
+.dnw-prio-toggles-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.dnw-dual-toggle {
+	display: inline-flex;
+	align-items: center;
+	background-color: #f6f4ef;
+	border: 1px solid #e2dfd8;
+	border-radius: 999px;
+	padding: 3px;
+	gap: 2px;
+	height: 34px;
+	min-height: 34px;
+	max-height: 34px;
+	box-sizing: border-box;
+	overflow: hidden;
+}
+
+.dnw-modal .dnw-dual-toggle > button.dnw-dual-btn,
+body.is-mobile .dnw-modal .dnw-dual-toggle > button.dnw-dual-btn,
+body.is-phone .dnw-modal .dnw-dual-toggle > button.dnw-dual-btn {
+	-webkit-appearance: none !important;
+	appearance: none !important;
+	background: transparent !important;
+	border: none !important;
+	border-radius: 999px !important;
+	padding: 0 13px !important;
+	margin: 0 !important;
+	height: 26px !important;
+	min-height: 26px !important;
+	max-height: 26px !important;
+	width: auto !important;
+	min-width: 0 !important;
+	line-height: 26px !important;
+	font-size: 12.5px !important;
+	font-weight: 500 !important;
+	color: #6b6862 !important;
+	cursor: pointer !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	white-space: nowrap !important;
+	box-sizing: border-box !important;
+	box-shadow: none !important;
+}
+
+.dnw-modal .dnw-dual-toggle > button.dnw-dual-btn.is-active,
+body.is-mobile .dnw-modal .dnw-dual-toggle > button.dnw-dual-btn.is-active,
+body.is-phone .dnw-modal .dnw-dual-toggle > button.dnw-dual-btn.is-active {
+	background-color: var(--dnw-accent, #9caf88) !important;
+	color: #ffffff !important;
+	font-weight: 600 !important;
+	border-radius: 999px !important;
+}
+
+.dnw-prio-preview-row {
+	margin-top: 2px;
+}
+
+.dnw-deadline-input-row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.dnw-clear-date-btn {
+	white-space: nowrap;
+}
+
+.dnw-modal-buttons {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 18px;
+	padding-top: 12px;
+	border-top: 1px solid #eeeae2;
+}
+
+.dnw-modal-right-btns {
+	display: flex;
+	gap: 8px;
+}
+
+.dnw-btn-primary {
+	background-color: var(--dnw-accent, #9caf88) !important;
+	border: 1px solid var(--dnw-accent, #9caf88) !important;
+	color: #ffffff !important;
+	border-radius: 999px !important;
+	padding: 6px 18px !important;
+	font-weight: 600 !important;
+	cursor: pointer !important;
+}
+
+.dnw-btn-secondary {
+	background-color: #ffffff !important;
+	border: 1px solid #dcd9d0 !important;
+	color: #5c5852 !important;
+	border-radius: 999px !important;
+	padding: 6px 14px !important;
+	cursor: pointer !important;
+}
+
+.dnw-btn-danger {
+	background-color: #fdf2f1 !important;
+	border: 1px solid #e8c3bf !important;
+	color: #a3433c !important;
+	border-radius: 999px !important;
+	padding: 6px 14px !important;
+	cursor: pointer !important;
+}
+
+/* =========================================================
+   ВКЛАДКА «КАЛЕНДАРЬ» (Google Calendar + Google Tasks)
+   ========================================================= */
+
+.dnw-cal-layout {
+	display: grid;
+	grid-template-columns: 275px minmax(0, 1fr);
+	gap: 14px;
+	align-items: start;
+}
+
+@media (max-width: 720px) {
+	.dnw-cal-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+.dnw-cal-left-col {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.dnw-cal-month-card,
+.dnw-cal-allday-card,
+.dnw-cal-tasks-card {
+	padding: 13px;
+}
+
+.dnw-cal-setup-card {
+	text-align: center;
+	padding: 28px 20px;
+}
+
+.dnw-cal-setup-card h3 {
+	margin-top: 0;
+	margin-bottom: 8px;
+}
+
+.dnw-cal-setup-card p {
+	color: #6b6862;
+	font-size: 13.5px;
+	margin-bottom: 16px;
+}
+
+/* Шапка мини-календаря месяца */
+.dnw-cal-month-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 10px;
+}
+
+.dnw-cal-month-title {
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.dnw-cal-nav-btn {
+	background-color: #ffffff !important;
+	border: 1px solid #e2dfd8 !important;
+	color: #5c5852 !important;
+	border-radius: 999px !important;
+	width: 26px !important;
+	height: 26px !important;
+	min-height: 26px !important;
+	padding: 0 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	cursor: pointer !important;
+	box-shadow: none !important;
+}
+
+.dnw-cal-nav-btn:hover {
+	border-color: var(--dnw-accent, #9caf88) !important;
+	color: #2f3e32 !important;
+}
+
+.dnw-cal-weekdays {
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	text-align: center;
+	margin-bottom: 5px;
+}
+
+.dnw-cal-weekday {
+	font-size: 11px;
+	font-weight: 600;
+	color: #8c877f;
+}
+
+.dnw-cal-days-grid {
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	gap: 3px;
+}
+
+.dnw-cal-day-cell {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 34px;
+	border-radius: 9px;
+	border: 1px solid transparent;
+	cursor: default;
+	user-select: none;
+	transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.dnw-cal-day-cell:not(.is-empty):hover {
+	background-color: #f6f4ef;
+	border-color: #e2dfd8;
+}
+
+.dnw-cal-day-cell.is-today {
+	border-color: var(--dnw-accent, #9caf88);
+	font-weight: 600;
+}
+
+.dnw-cal-day-cell.is-note-date {
+	background-color: #eef5ef;
+	border-color: var(--dnw-accent, #9caf88);
+	color: #2f3e32;
+	font-weight: 700;
+}
+
+.theme-dark .dnw-cal-day-cell:not(.is-empty):hover {
+	background-color: rgba(255, 255, 255, 0.06);
+}
+
+.theme-dark .dnw-cal-day-cell.is-note-date {
+	background-color: rgba(156, 175, 136, 0.22);
+	color: #e5ece6;
+}
+
+.dnw-cal-day-num {
+	font-size: 12px;
+	line-height: 1.2;
+}
+
+.dnw-cal-dots {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 3px;
+	height: 5px;
+	margin-top: 2px;
+}
+
+.dnw-cal-dot {
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	display: inline-block;
+}
+
+/* Всплывающий тултип при наведении на день месяца */
+.dnw-cal-tooltip {
+	position: fixed;
+	z-index: 9999;
+	background-color: #ffffff;
+	border: 1px solid #dcd9d0;
+	border-radius: 12px;
+	padding: 10px 12px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+	min-width: 190px;
+	max-width: 280px;
+	pointer-events: none;
+	font-family: var(--font-interface);
+	color: #2c2b29;
+}
+
+.theme-dark .dnw-cal-tooltip {
+	background-color: #2b2b2b;
+	border-color: rgba(255, 255, 255, 0.16);
+	color: #e5e2dc;
+}
+
+.dnw-cal-tooltip-date {
+	font-size: 12px;
+	font-weight: 700;
+	color: #4f5d52;
+	margin-bottom: 6px;
+	padding-bottom: 4px;
+	border-bottom: 1px solid #f0ede6;
+}
+
+.theme-dark .dnw-cal-tooltip-date {
+	color: #b7ccb9;
+	border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.dnw-cal-tooltip-empty {
+	font-size: 12px;
+	color: #9b968e;
+}
+
+.dnw-cal-tooltip-list {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.dnw-cal-tooltip-row {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	line-height: 1.3;
+}
+
+.dnw-cal-tooltip-dot {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+.dnw-cal-tooltip-time {
+	font-weight: 600;
+	color: #5c685e;
+	white-space: nowrap;
+}
+
+.theme-dark .dnw-cal-tooltip-time {
+	color: #a6c4a8;
+}
+
+.dnw-cal-tooltip-title {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+/* Список событий на весь день под календарём */
+.dnw-cal-allday-list {
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+}
+
+.dnw-cal-allday-list .dnw-cal-event-card {
+	padding: 9px 11px;
+}
+
+/* Блок задач Google Tasks под событиями на весь день */
+.dnw-cal-tasks-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 10px;
+}
+
+.dnw-cal-gtask-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	padding: 8px 10px;
+	border-radius: 12px;
+	border: 1px solid #eae7e0;
+	background-color: #ffffff;
+}
+
+.dnw-cal-gtask-row.is-overdue {
+	background-color: #fbf1ef;
+	border-color: #ebd0cc;
+}
+
+.theme-dark .dnw-cal-gtask-row {
+	background-color: #2b2b2b;
+	border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dnw-cal-gtask-row.is-done .dnw-cal-gtask-title {
+	text-decoration: line-through;
+	opacity: 0.55;
+}
+
+.dnw-cal-gtask-info {
+	flex: 1;
+	min-width: 0;
+}
+
+.dnw-cal-gtask-title {
+	font-size: 12.5px;
+	line-height: 1.35;
+	word-break: break-word;
+	margin-bottom: 3px;
+}
+
+.dnw-cal-add-gtask {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+}
+
+.dnw-cal-add-gtask input[type="text"] {
+	flex: 1;
+	min-width: 0;
+	padding: 6px 10px;
+	border-radius: 999px;
+	border: 1px solid #dcd9d0;
+	font-size: 12px;
+	background: var(--background-primary);
+}
+
+.dnw-cal-add-gtask-btn {
+	padding: 4px 11px !important;
+	min-height: 0 !important;
+	flex-shrink: 0;
+}
+
+/* Правая колонка: Расписание дня */
+.dnw-cal-tl-actions {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.dnw-cal-tl-body {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.dnw-cal-event-card {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 10px 12px;
+	border-radius: 14px;
+	border: 1px solid #eae7e0;
+	border-left-width: 4px;
+	background-color: #ffffff;
+	cursor: pointer;
+	transition: transform 0.12s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.theme-dark .dnw-cal-event-card {
+	background-color: #2b2b2b;
+	border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dnw-cal-event-card:hover {
+	transform: translateY(-1px);
+	border-color: var(--dnw-accent, #9caf88);
+}
+
+/* Прошедшие события (приглушённый вид) */
+.dnw-cal-event-card.is-past {
+	opacity: 0.48;
+	background-color: #faf9f6;
+}
+
+.dnw-cal-event-card.is-past:hover {
+	opacity: 0.85;
+}
+
+.theme-dark .dnw-cal-event-card.is-past {
+	background-color: rgba(255, 255, 255, 0.03);
+}
+
+.dnw-cal-event-time {
+	font-size: 11.5px;
+	font-weight: 600;
+	color: #5c685e;
+	min-width: 78px;
+	white-space: nowrap;
+	padding-top: 2px;
+}
+
+.theme-dark .dnw-cal-event-time {
+	color: #a6c4a8;
+}
+
+.dnw-cal-event-info {
+	flex: 1;
+	min-width: 0;
+}
+
+.dnw-cal-event-top {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	gap: 5px;
+}
+
+.dnw-cal-event-title-wrap {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	width: 100%;
+	min-width: 0;
+}
+
+.dnw-cal-event-title {
+	font-size: 13.5px;
+	font-weight: 600;
+	line-height: 1.35;
+	word-break: normal;
+	overflow-wrap: break-word;
+	flex: 1;
+}
+
+.dnw-cal-event-right-meta {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 6px;
+	flex-shrink: 0;
+}
+
+.dnw-cal-badge {
+	font-size: 10.5px;
+	font-weight: 500;
+	padding: 1px 8px;
+	border-radius: 999px;
+	border: 1px solid #dcd9d0;
+	color: #5c5852;
+	white-space: nowrap;
+}
+
+.theme-dark .dnw-cal-badge {
+	color: #d6d3cc;
+}
+
+.dnw-cal-ev-edit-btn {
+	background: transparent !important;
+	border: 1px solid transparent !important;
+	color: #8c877f !important;
+	border-radius: 6px !important;
+	padding: 1px 5px !important;
+	font-size: 12px !important;
+	line-height: 1.2 !important;
+	cursor: pointer !important;
+	box-shadow: none !important;
+	height: auto !important;
+	min-height: 0 !important;
+}
+
+.dnw-cal-ev-edit-btn:hover {
+	background-color: #f4f2ec !important;
+	border-color: #e2dfd8 !important;
+	color: #2f3e32 !important;
+}
+
+/* Раскрывающееся описание события */
+.dnw-cal-event-desc {
+	font-size: 12px;
+	color: #6e6a63;
+	line-height: 1.42;
+	white-space: pre-line;
+	word-break: break-word;
+}
+
+.dnw-cal-event-desc.is-collapsed {
+	display: none;
+}
+
+.dnw-cal-event-desc.is-expanded {
+	display: block;
+	margin-top: 6px;
+	padding-left: 8px;
+	border-left: 2px solid #e6e2d8;
+}
+
+.theme-dark .dnw-cal-event-desc {
+	color: #aba69e;
+	border-left-color: rgba(255, 255, 255, 0.15);
+}
+
+.dnw-cal-time-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+}
+
+/* Убираем пустое пространство справа в карточках расписания */
+.dnw-cal-event-card {
+	width: 100% !important;
+	box-sizing: border-box !important;
+}
+
+.dnw-cal-event-info {
+	flex: 1 1 auto !important;
+	width: 100% !important;
+	min-width: 0 !important;
+}
+
+.dnw-cal-event-top {
+	flex-direction: row !important;
+	align-items: center !important;
+	justify-content: space-between !important;
+	gap: 8px !important;
+	width: 100% !important;
+}
+
+.dnw-cal-event-title-wrap {
+	flex: 1 1 auto !important;
+	width: auto !important;
+	justify-content: flex-start !important;
+	gap: 6px !important;
+}
+
+.dnw-cal-event-right-meta {
+	margin-left: auto !important;
+	justify-content: flex-end !important;
+}
+
+/* Исправляем обрезание нижних букв (y, g, p, у) в выпадающих списках модалок */
+.dnw-modal select {
+	height: auto !important;
+	min-height: 36px !important;
+	line-height: 1.4 !important;
+	padding-top: 6px !important;
+	padding-bottom: 6px !important;
+}
+
+/* =========================================================
+   МОБИЛЬНАЯ АДАПТАЦИЯ МОДАЛЬНЫХ ОКОН (iOS / Android)
+   ========================================================= */
+
+.dnw-modal {
+	max-width: 100%;
+	box-sizing: border-box;
+	overflow-x: hidden;
+}
+
+.dnw-form-group {
+	min-width: 0;
+}
+
+/* Фикс вылезающих полей даты и времени на iOS */
+.dnw-form-group input[type="date"],
+.dnw-form-group input[type="time"],
+.dnw-form-group input[type="text"],
+.dnw-form-group select,
+.dnw-form-group textarea {
+	width: 100% !important;
+	max-width: 100% !important;
+	min-width: 0 !important;
+	box-sizing: border-box !important;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+/* Выравнивание текста внутри нативных полей даты/времени iOS по левому краю */
+.dnw-form-group input[type="date"]::-webkit-date-and-time-value,
+.dnw-form-group input[type="time"]::-webkit-date-and-time-value {
+	text-align: left;
+}
+
+/* Две колонки для «Начало» и «Окончание» без выхода за границы */
+.dnw-cal-time-row {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+	gap: 10px !important;
+	width: 100% !important;
+	box-sizing: border-box !important;
+}
+
+/* Нормальные отступы и перенос для кнопок футера модалки */
+.dnw-modal-buttons {
+	display: flex !important;
+	flex-wrap: wrap !important;
+	align-items: center !important;
+	justify-content: space-between !important;
+	gap: 8px !important;
+	width: 100% !important;
+	box-sizing: border-box !important;
+}
+
+.dnw-modal-right-btns {
+	display: flex !important;
+	flex-wrap: wrap !important;
+	gap: 8px !important;
+}
+
+@media (max-width: 480px) {
+	.dnw-modal-buttons button,
+	.dnw-modal-right-btns button {
+		padding: 7px 12px !important;
+		font-size: 13px !important;
+	}
+}
+
+/* =========================================================
+   Daily Notes 2.1 — Organic Minimal / Obsidian-native polish
+   Матовые поверхности, типографика и доступные состояния.
+   Без фоновых изображений, стеклянных слоёв и тяжёлых эффектов.
+   ========================================================= */
+
+.dnw-inline-root {
+  --dnw-sage: #8fa783;
+  --dnw-sage-strong: #718b66;
+  --dnw-sage-soft: #edf2e9;
+  --dnw-ink: var(--text-normal, #343630);
+  --dnw-muted: var(--text-muted, #777a72);
+  --dnw-border: var(--background-modifier-border, #e1e4dc);
+  --dnw-surface: var(--background-primary, #fff);
+  --dnw-surface-soft: var(--background-secondary, #f7f8f5);
+  color: var(--dnw-ink);
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 100%;
+}
+
+.dnw-inline-root .dnw-brand-title {
+  font-size: 25px;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.dnw-inline-root .dnw-season-icon {
+  font-size: 21px;
+}
+
+.dnw-inline-root .dnw-note-card,
+.dnw-inline-root .dnw-kanban-col,
+.dnw-inline-root .dnw-cal-month-card,
+.dnw-inline-root .dnw-cal-allday-card,
+.dnw-inline-root .dnw-cal-tasks-card {
+  background: var(--dnw-surface);
+  border-color: var(--dnw-border);
+  box-shadow: 0 1px 2px rgba(35, 42, 32, 0.035);
+}
+
+.dnw-inline-root .dnw-note-card-title,
+.dnw-inline-root .dnw-kanban-col-title,
+.dnw-inline-root .dnw-cal-month-title {
+  color: var(--dnw-ink);
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.dnw-inline-root .dnw-task-title,
+.dnw-inline-root .dnw-cal-event-title,
+.dnw-inline-root .dnw-cal-gtask-title,
+.dnw-inline-root .dnw-note-preview,
+.dnw-inline-root .dnw-note-bullet-text {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.dnw-inline-root .dnw-task-desc,
+.dnw-inline-root .dnw-note-placeholder,
+.dnw-inline-root .dnw-empty-text {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.dnw-inline-root .dnw-task-meta,
+.dnw-inline-root .dnw-deadline-badge,
+.dnw-inline-root .dnw-overdue-badge,
+.dnw-inline-root .dnw-prio-badge,
+.dnw-inline-root .dnw-cal-badge {
+  font-size: 11.5px;
+  line-height: 1.35;
+}
+
+.dnw-inline-root .dnw-sage-outline-btn,
+.dnw-inline-root .dnw-habit-btn,
+.dnw-inline-root .dnw-note-edit-btn,
+.dnw-inline-root .dnw-cal-nav-btn,
+.dnw-inline-root .dnw-cal-ev-edit-btn,
+.dnw-inline-root .dnw-add-task-btn {
+  min-height: 34px !important;
+}
+
+.dnw-inline-root .dnw-habit-btn {
+  padding: 7px 14px !important;
+}
+
+.dnw-inline-root .dnw-pill-switcher {
+  min-height: 40px;
+  height: 40px;
+}
+
+.dnw-inline-root .dnw-pill-switcher > button.dnw-pill-switch-btn {
+  min-height: 32px !important;
+  height: 32px !important;
+  line-height: 1.2 !important;
+  padding-inline: 15px !important;
+}
+
+.dnw-inline-root .dnw-task-item,
+.dnw-inline-root .dnw-cal-event-card,
+.dnw-inline-root .dnw-note-card {
+  border-radius: 14px;
+}
+
+.dnw-inline-root .dnw-task-item:hover,
+.dnw-inline-root .dnw-cal-event-card:hover,
+.dnw-inline-root .dnw-note-card:hover {
+  border-color: color-mix(in srgb, var(--dnw-sage) 45%, var(--dnw-border));
+}
+
+.dnw-inline-root button:focus-visible,
+.dnw-inline-root input:focus-visible,
+.dnw-inline-root textarea:focus-visible,
+.dnw-inline-root select:focus-visible,
+.dnw-inline-root [tabindex]:focus-visible {
+  outline: 2px solid var(--dnw-sage-strong) !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 3px rgba(143, 167, 131, 0.18) !important;
+}
+
+.dnw-inline-root button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+.theme-dark .dnw-inline-root {
+  --dnw-sage: #9caf8e;
+  --dnw-sage-strong: #b4c7a6;
+  --dnw-sage-soft: #293629;
+  --dnw-ink: var(--text-normal, #e5e7df);
+  --dnw-muted: var(--text-muted, #a5aa9f);
+  --dnw-border: var(--background-modifier-border, #3a4038);
+  --dnw-surface: var(--background-secondary, #242923);
+  --dnw-surface-soft: var(--background-secondary-alt, #2b312a);
+}
+
+.theme-dark .dnw-inline-root .dnw-task-item,
+.theme-dark .dnw-inline-root .dnw-note-card,
+.theme-dark .dnw-inline-root .dnw-kanban-col,
+.theme-dark .dnw-inline-root .dnw-cal-month-card,
+.theme-dark .dnw-inline-root .dnw-cal-allday-card,
+.theme-dark .dnw-inline-root .dnw-cal-tasks-card {
+  background: var(--dnw-surface);
+  border-color: var(--dnw-border);
+}
+
+@media (max-width: 720px) {
+  .dnw-inline-root {
+    padding-inline: 10px;
+    padding-bottom: 32px;
+  }
+  .dnw-inline-root .dnw-brand-title {
+    font-size: 22px;
+  }
+  .dnw-inline-root .dnw-habits-bar {
+    gap: 7px;
+  }
+  .dnw-inline-root .dnw-habit-btn {
+    padding-inline: 11px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dnw-inline-root *,
+  .dnw-inline-root *::before,
+  .dnw-inline-root *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* Daily Hub settings navigation */
+.dnw-settings-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 18px;
+}
+
+.dnw-settings-nav-btn {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.dnw-settings-nav-btn.is-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.dnw-settings-section {
+  min-width: 0;
+}
+
+.dnw-inline-root .dnw-task-item.is-overdue { border-color: var(--dnw-overdue, #d47a73); }
+.dnw-inline-root .dnw-pill-switcher { flex-wrap: wrap; height: auto; max-height: none; }
+@media (max-width: 480px) { .dnw-notes-list, .dnw-kanban-board { grid-template-columns: minmax(0, 1fr); } .dnw-top-bar { flex-wrap: wrap; } .dnw-modal .dnw-dual-toggle > button.dnw-dual-btn { padding-inline: 8px !important; } }
